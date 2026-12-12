@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>d0kke – Counter-Strike 2</title>
+<meta name="claude:search" content="Personal Counter-Strike 2 player page for d0kke. Dark purple design with a crosshair in the name, plus game settings, PC specs, gear and social links. Similar to an esports profile or gaming portfolio.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#150b26; --bg2:#1f1038; --line:#3a2463; --ink:#f1eaff; --mute:#a897cc;
+  --p:#a855f7; --p2:#c084fc; --glow:#7c3aed;
+  --f-display:'Unbounded','Arial Black',sans-serif; --f-body:'Figtree','Segoe UI',sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--f-body)}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;flex-wrap:wrap;gap:8px 16px}
+nav div{display:flex;flex-wrap:wrap;justify-content:flex-end}
+nav b{font:800 18px var(--f-display);letter-spacing:.02em}
+nav a{color:var(--mute);text-decoration:none;margin-left:22px}
+nav a:hover,nav a:focus-visible{color:var(--p2);outline:none}
+.hero{position:relative;padding:9vh 0 10vh;overflow:hidden}
+.hero::before{content:"";position:absolute;left:50%;top:38%;width:min(90vw,720px);aspect-ratio:1;transform:translate(-50%,-50%);
+  background:radial-gradient(circle,var(--glow) 0%,transparent 65%);opacity:.45;pointer-events:none}
+h1{position:relative;margin:0;font:800 clamp(56px,17vw,190px)/1 var(--f-display);letter-spacing:-.03em;text-align:center;
+  color:var(--p);text-shadow:0 0 40px rgba(168,85,247,.55)}
+.zero{position:relative;display:inline-block;width:.62em;height:.62em;border:.09em solid var(--p);border-radius:50%;vertical-align:-.02em;margin:0 .03em}
+.zero::before,.zero::after{content:"";position:absolute;background:var(--p2)}
+.zero::before{left:50%;top:-.2em;bottom:-.2em;width:.05em;transform:translateX(-50%)}
+.zero::after{top:50%;left:-.2em;right:-.2em;height:.05em;transform:translateY(-50%)}
+.zero i{position:absolute;inset:50% auto auto 50%;width:.09em;height:.09em;background:var(--ink);border-radius:50%;transform:translate(-50%,-50%)}
+@media (prefers-reduced-motion:no-preference){.zero{animation:lock 1.4s cubic-bezier(.2,.8,.2,1) 1}}
+@keyframes lock{from{transform:scale(2.4) rotate(90deg);opacity:0}to{transform:none;opacity:1}}
+.tag{position:relative;text-align:center;color:var(--mute);font-size:19px;margin:18px auto 0;max-width:40ch}
+.cta{display:inline-block;margin-top:28px;padding:13px 26px;background:var(--p);color:#150b26;font-weight:600;text-decoration:none;border-radius:8px}
+.cta:hover,.cta:focus-visible{background:var(--p2);outline:3px solid var(--ink);outline-offset:3px}
+.center{text-align:center}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 24px;font:800 clamp(22px,4vw,32px)/1.2 var(--f-display);color:var(--p2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.box{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:18px 20px}
+.box span{display:block;color:var(--mute);font-size:14px}
+.box strong{font-size:22px}
+ul{padding:0;margin:0}
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:8px}
+.socials li{list-style:none}
+.socials a{display:block;padding:12px 24px;border:1px solid var(--p);border-radius:8px;color:var(--ink);text-decoration:none;font-weight:600}
+.socials a:hover,.socials a:focus-visible{background:var(--p);color:#150b26;outline:none}
+footer{padding:36px 0 90px;border-top:1px solid var(--line);color:var(--mute);font-size:15px;text-align:center}
+.row{display:grid;grid-template-columns:1fr 2fr auto;gap:8px;margin-bottom:8px}
+@media (max-width:640px){.row{grid-template-columns:1fr}}
+input,textarea{width:100%;font:inherit;padding:10px 12px;border-radius:8px;border:1px solid var(--line);background:var(--bg2);color:var(--ink)}
+input:focus-visible,textarea:focus-visible{outline:2px solid var(--p2)}
+textarea{min-height:90px}
+button{font:600 15px var(--f-body);padding:10px 18px;border-radius:8px;border:1px solid var(--p);background:var(--bg2);color:var(--ink);cursor:pointer}
+button:hover,button:focus-visible{outline:2px solid var(--p2)}
+button.primary{background:var(--p);color:#150b26}
+#ui{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;align-items:center;z-index:5}
+#ui span{color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav><b>d<span style="color:var(--p)">0</span>kke</b><div><a href="#opsaetning">Game settings</a><a href="#pc">PC specs</a><a href="#gear">Gear</a><a href="#kontakt">Find me</a></div></nav>
+
+  <header class="hero">
+    <h1 aria-label="d0kke">d<span class="zero" aria-hidden="true"><i></i></span>kke</h1>
+    <p class="tag" id="intro">Competitive Counter-Strike 2 player from Denmark. Find my competitive profiles, settings, gear and social links — all in one place.</p>
+    <p class="center"><a class="cta" href="#kontakt">Find me online</a></p>
+  </header>
+
+  <div id="app"></div>
+</div>
+<footer>© d0kke</footer>
+<div id="ui"></div>
+
+<script type="application/json" id="data">{"intro":"Competitive Counter-Strike 2 player from Denmark. Find my competitive profiles, settings, gear and social links — all in one place.","settings":[["Sensitivity","2.3"],["DPI","400"],["Resolution","1280×960"]],"pc":[["CPU","AMD Ryzen 7 9800X3D"],["GPU","NVIDIA GeForce RTX 5070"],["RAM","32GB DDR5"],["Storage","1TB"]],"gear":[["Monitor","BenQ Zowie XL2566K+"],["Mouse","Logitech G PRO X2 SUPERSTRIKE"],["Keyboard","SteelSeries Apex Pro TKL"],["Mousepad","SteelSeries QcK+"],["Headset","AceZone A-Spire Wireless"],["Chair","Secretlab TITAN Evo Dark Knight"]],"links":[["X","https://x.com/d0kkeCS"],["Twitch","https://www.twitch.tv/d0kkecs"],["FACEIT","https://www.faceit.com/en/players/d0kke64"],["Powerligaen","https://liga.dust2.dk/spillere/76561198873805750/d0kke"],["Settings","https://settings.gg/user/913540022"],["Steam","https://steamcommunity.com/id/shhhh1767/"]]}</script>
+<script>
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let S=JSON.parse(document.getElementById('data').textContent);
+const ORIG=JSON.stringify(S);
+let editing=false,canEdit=false,saving=false,note='';
+const SECTIONS=[
+  {k:'settings',id:'opsaetning',title:'Game settings'},
+  {k:'pc',id:'pc',title:'PC specs'},
+  {k:'gear',id:'gear',title:'My gear'},
+  {k:'links',id:'kontakt',title:'Find me',links:true}
+];
+function render(){
+  const app=document.getElementById('app');app.textContent='';
+  document.getElementById('intro').textContent=S.intro;
+  if(editing){
+    const b=el('section');b.append(el('h2',null,'Intro text'));
+    const ta=el('textarea');ta.value=S.intro;ta.setAttribute('aria-label','Intro text');
+    ta.oninput=()=>{S.intro=ta.value;document.getElementById('intro').textContent=S.intro};
+    b.append(ta);app.append(b);
+  }
+  for(const sec of SECTIONS){
+    const s=el('section',sec.links&&!editing?'center':'');s.id=sec.id;
+    s.append(el('h2',null,sec.title));
+    const list=S[sec.k];
+    if(!editing){
+      const wrap=el(sec.links?'ul':'div',sec.links?'socials':'grid');
+      list.forEach(([a,b])=>{
+        if(sec.links){
+          const li=el('li'),x=el('a',null,a);
+          if(/^https:\/\//.test(b))x.href=b;
+          li.append(x);wrap.append(li);
+        }else{
+          const d=el('div','box');d.append(el('span',null,a),el('strong',null,b));wrap.append(d);
+        }
+      });
+      s.append(wrap);
+    }else{
+      list.forEach((it,i)=>{
+        const r=el('div','row');
+        const a=el('input');a.value=it[0];a.setAttribute('aria-label','Label');a.oninput=()=>{it[0]=a.value};
+        const b=el('input');b.value=it[1];b.setAttribute('aria-label',sec.links?'Link (https://)':'Value');b.oninput=()=>{it[1]=b.value};
+        const x=el('button',null,'Remove');x.onclick=()=>{list.splice(i,1);render()};
+        r.append(a,b,x);s.append(r);
+      });
+      const add=el('button',null,'Add row');add.onclick=()=>{list.push(['',''] );render()};
+      s.append(add);
+    }
+    app.append(s);
+  }
+  bar();
+}
+function bar(){
+  const u=document.getElementById('ui');u.textContent='';
+  if(!canEdit)return;
+  if(note)u.append(el('span',null,note));
+  if(!editing){
+    const b=el('button','primary','Edit page');b.onclick=()=>{editing=true;note='';render()};u.append(b);
+  }else{
+    const c=el('button',null,'Cancel');c.onclick=()=>{S=JSON.parse(ORIG);editing=false;note='';render()};
+    const sv=el('button','primary','Save');sv.onclick=save;
+    u.append(c,sv);
+  }
+}
+async function save(){
+  if(saving)return;saving=true;note='Saving…';bar();
+  try{
+    for(const k of ['settings','pc','gear','links'])S[k]=S[k].filter(x=>x[0].trim()||x[1].trim());
+    const clone=document.documentElement.cloneNode(true);
+    clone.querySelector('#app').textContent='';
+    clone.querySelector('#ui').textContent='';
+    clone.querySelector('#intro').textContent=S.intro;
+    clone.querySelector('#data').textContent=JSON.stringify(S).replace(/</g,'\\u003c');
+    const art=await claude.use('artifact');
+    if(!art)throw new Error('unavailable');
+    await art.publish('<!DOCTYPE html>\n'+clone.outerHTML);
+  }catch(e){
+    saving=false;note='Could not save. Try again.';bar();
+  }
+}
+render();
+(async()=>{
+  try{
+    if(!window.claude)return;
+    const u=await claude.use('user');
+    canEdit=!!(u&&await u.canEdit());
+  }catch(e){}
+  bar();
+})();
+</script>
+</body>
+</html>
